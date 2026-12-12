@@ -11,9 +11,10 @@ automatically collects system health information.
 - Disk usage monitoring
 - System load average monitoring
 - Top CPU-consuming processes
-- Threshold-based resource alerts
-- Automatic monitoring using Cron
+- Threshold-based alerts
+- Automatic report generation
 - Log file generation
+- Cron-based scheduling (every 5 minutes)
 
 ## Technologies
 - Bash Scripting

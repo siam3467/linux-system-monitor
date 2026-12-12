@@ -31,3 +31,168 @@ VMSTAT SYSTEM INFORMATION
 ======================================
           REPORT COMPLETED
 ======================================
+======================================
+       LINUX SYSTEM HEALTH REPORT
+======================================
+Date: Sat Dec 12 02:15:02 PM UTC 2026
+Hostname: siam-devops
+
+CPU Usage: 0.25%
+Memory Usage: 28.18%
+Disk Usage: 31%
+Load Average: 0.08 0.19 0.09
+
+RESOURCE ALERTS
+--------------------------------------
+[OK] CPU usage is normal.
+[OK] Memory usage is normal.
+[OK] Disk usage is normal.
+
+TOP 5 CPU CONSUMING PROCESSES
+--------------------------------------
+    PID COMMAND         %CPU %MEM
+   2816 gnome-shell      5.5  5.5
+   3092 ibus-extension-  0.6  0.6
+   3798 gnome-terminal-  0.5  1.1
+      1 systemd          0.2  0.2
+   2896 ibus-daemon      0.1  0.3
+
+VMSTAT SYSTEM INFORMATION
+--------------------------------------
+ 0  0      0 4139228  53032 1505584    0    0     0     0  175   87  0  0 100  0  0  0
+
+======================================
+          REPORT COMPLETED
+======================================
+======================================
+       LINUX SYSTEM HEALTH REPORT
+======================================
+Date: Sat Dec 12 02:16:04 PM UTC 2026
+Hostname: siam-devops
+
+CPU Usage: 0.50%
+Memory Usage: 28.27%
+Disk Usage: 31%
+Load Average: 0.08 0.17 0.09
+
+RESOURCE ALERTS
+--------------------------------------
+[OK] CPU usage is normal.
+[OK] Memory usage is normal.
+[OK] Disk usage is normal.
+
+TOP 5 CPU CONSUMING PROCESSES
+--------------------------------------
+    PID COMMAND         %CPU %MEM
+   2816 gnome-shell      4.5  5.5
+   3092 ibus-extension-  0.4  0.6
+   3798 gnome-terminal-  0.4  1.1
+      1 systemd          0.2  0.2
+   2896 ibus-daemon      0.1  0.3
+
+VMSTAT SYSTEM INFORMATION
+--------------------------------------
+ 0  0      0 4119696  54132 1519660    0    0     0     0  475  377  1  0 99  0  0  0
+
+======================================
+          REPORT COMPLETED
+======================================
+======================================
+       LINUX SYSTEM HEALTH REPORT
+======================================
+Date: Sat Dec 12 02:20:02 PM UTC 2026
+Hostname: siam-devops
+
+CPU Usage: 0.25%
+Memory Usage: 28.32%
+Disk Usage: 31%
+Load Average: 0.06 0.13 0.09
+
+RESOURCE ALERTS
+--------------------------------------
+[OK] CPU usage is normal.
+[OK] Memory usage is normal.
+[OK] Disk usage is normal.
+
+TOP 5 CPU CONSUMING PROCESSES
+--------------------------------------
+    PID COMMAND         %CPU %MEM
+   2816 gnome-shell      3.4  5.5
+   3798 gnome-terminal-  0.3  1.1
+   3092 ibus-extension-  0.2  0.6
+      1 systemd          0.1  0.2
+   2896 ibus-daemon      0.1  0.3
+
+VMSTAT SYSTEM INFORMATION
+--------------------------------------
+ 0  0      0 4114812  54240 1519768    0    0     0     0  166   80  0  0 100  0  0  0
+
+======================================
+          REPORT COMPLETED
+======================================
+======================================
+       LINUX SYSTEM HEALTH REPORT
+======================================
+Date: Sat Dec 12 02:25:02 PM UTC 2026
+Hostname: siam-devops
+
+CPU Usage: 0.00%
+Memory Usage: 28.30%
+Disk Usage: 31%
+Load Average: 0.16 0.11 0.08
+
+RESOURCE ALERTS
+--------------------------------------
+[OK] CPU usage is normal.
+[OK] Memory usage is normal.
+[OK] Disk usage is normal.
+
+TOP 5 CPU CONSUMING PROCESSES
+--------------------------------------
+    PID COMMAND         %CPU %MEM
+   2816 gnome-shell      2.4  5.5
+   3798 gnome-terminal-  0.2  1.2
+   3092 ibus-extension-  0.1  0.6
+      1 systemd          0.0  0.2
+   2896 ibus-daemon      0.0  0.3
+
+VMSTAT SYSTEM INFORMATION
+--------------------------------------
+ 0  0      0 4113804  54320 1521780    0    0     0     0  207   93  0  0 100  0  0  0
+
+======================================
+          REPORT COMPLETED
+======================================
+======================================
+       LINUX SYSTEM HEALTH REPORT
+======================================
+Date: Sat Dec 12 02:30:02 PM UTC 2026
+Hostname: siam-devops
+
+CPU Usage: 0.00%
+Memory Usage: 28.24%
+Disk Usage: 31%
+Load Average: 0.02 0.05 0.07
+
+RESOURCE ALERTS
+--------------------------------------
+[OK] CPU usage is normal.
+[OK] Memory usage is normal.
+[OK] Disk usage is normal.
+
+TOP 5 CPU CONSUMING PROCESSES
+--------------------------------------
+    PID COMMAND         %CPU %MEM
+   2816 gnome-shell      1.8  5.5
+   3798 gnome-terminal-  0.1  1.2
+   3092 ibus-extension-  0.1  0.6
+      1 systemd          0.0  0.2
+   2896 ibus-daemon      0.0  0.3
+
+VMSTAT SYSTEM INFORMATION
+--------------------------------------
+ 0  0      0 4119196  54620 1521916    0    0     0     0  177   79  0  0 100  0  0  0
+
+======================================
+          REPORT COMPLETED
+======================================

@@ -4,7 +4,10 @@
 # Linux System Monitoring Tool
 # Author:Md.Siam
 
-LOG_FILE="logs/system-monitor.log"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+LOG_FILE="$SCRIPT_DIR/logs/system-monitor.log"
+REPORT_FILE="$SCRIPT_DIR/reports/health-report.txt"
 
 CPU_THRESHOLD=80
 MEM_THRESHOLD=80
@@ -100,5 +103,5 @@ LOAD_AVG=$(awk '{print $1, $2, $3}' /proc/loadavg)
     echo "          REPORT COMPLETED"
     echo "======================================"
 
-} | tee -a "$LOG_FILE"
+} | tee -a "$LOG_FILE" "$REPORT_FILE"
 
